@@ -87,3 +87,5 @@ gem "addressable", ">= 2.9.0"
 gem "bcrypt", ">= 3.1.22"
 gem "msgpack", ">= 1.8.2"
 gem "rubyzip", ">= 3.4.0"
+# sprockets 4.2.2 passes create_additions:, which json 3 removed
+gem "json", "< 3"
