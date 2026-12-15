@@ -239,7 +239,7 @@ class Chapter < ApplicationRecord
     wheres = [
       where('name LIKE ?', "%#{query}%"),
       where('institution_name LIKE ?', "%#{query}%"),
-      where('location LIKE ?', "%#{query}%")
+      where("CONCAT_WS(', ', city, state) LIKE ?", "%#{query}%")
     ]
 
     return wheres.reduce(:or) if include_inactive
