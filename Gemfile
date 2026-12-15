@@ -11,7 +11,7 @@ gem "sprockets-rails"
 gem "mysql2", "~> 0.5"
 
 # Use the Puma web server [https://github.com/puma/puma]
-gem "puma", "~> 7.2.1"
+gem "puma", "~> 8.2"
 
 # Bundle and transpile JavaScript [https://github.com/rails/jsbundling-rails]
 gem "jsbundling-rails"
@@ -80,12 +80,10 @@ gem 'dotenv-rails', groups: [:development, :test]
 gem "devise", "~> 5.0", ">= 5.0.4"
 
 # Use rack
-gem 'rack', '~> 2.2'
+gem 'rack', '~> 3.2'
 
 gem "csv", "~> 3.3"
 gem "addressable", ">= 2.9.0"
 gem "bcrypt", ">= 3.1.22"
 gem "msgpack", ">= 1.8.2"
 gem "rubyzip", ">= 3.4.0"
-# sprockets 4.2.2 passes create_additions:, which json 3 removed
-gem "json", "< 3"
